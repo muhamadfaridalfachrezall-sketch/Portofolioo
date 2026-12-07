@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio pribadi dan karya digital.">
+  <title>Farid — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-mark">F<span>.</span></div>
+    <div class="loader-line"><i></i></div>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kembali ke beranda">Farid<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Beranda</a>
+      <a href="#about" class="nav-link">Tentang</a>
+      <a href="#skills" class="nav-link">Keahlian</a>
+      <a href="#projects" class="nav-link">Proyek</a>
+      <a href="#contact" class="nav-link">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema"><span>◐</span></button>
+      <a class="header-cta" href="#contact">Hubungi saya <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow reveal"><span class="status-dot"></span> TERBUKA UNTUK PELUANG BARU</div>
+        <p class="hero-intro reveal delay-1">Halo, saya</p>
+        <h1 class="hero-title reveal delay-2">Muhammad Farid<br><span>Al Fachreza</span><b class="title-period">.</b></h1>
+        <div class="role-line reveal delay-3"><span class="role-prefix">Saya seorang</span> <span id="typingText">Web
+            Developer</span><span class="typing-caret">|</span></div>
+        <p class="hero-description reveal delay-4">Saya senang membangun pengalaman digital yang menarik, fungsional,
+          dan mudah digunakan. Selalu belajar, bereksperimen, dan berkembang melalui setiap karya.</p>
+        <div class="hero-buttons reveal delay-4">
+          <a href="#projects" class="btn btn-primary magnetic">Lihat proyek <span>↗</span></a>
+          <a href="#about" class="btn btn-ghost">Kenali saya <span></span></a>
+        </div>
+        <div class="hero-social reveal delay-4">
+          <span>IKUTI SAYA</span><i></i>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal delay-2">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="visual-card">
+          <div class="visual-top"><span>PROFILE / 001</span><span class="live-indicator">● ONLINE</span></div>
+          <div class="avatar-wrap">
+            <div class="avatar-ring"></div>
+            <img class="avatar" src="profile.jpeg" alt="Foto Farid">
+            <div class="avatar-spark spark-one">✳</div>
+            <div class="avatar-spark spark-two">✦</div>
+          </div>
+          <div class="visual-bottom">
+            <div><strong>Muhammad Farid Al Fachreza</strong><small>Creative learner & developer</small></div><span
+              class="arrow-circle">↗</span>
+          </div>
+        </div>
+        <div class="float-tag tag-code"><span>⌘</span> HTML · CSS · JS</div>
+        <div class="float-tag tag-design"><span>✳</span> CREATIVE MINDSET</div>
+        <div class="hero-index">01 <i></i> 05</div>
+      </div>
+    </section>
+
+    <section class="about section-shell section-pad" id="about">
+      <div class="section-kicker reveal"><span>01 / TENTANG SAYA</span><i></i></div>
+      <div class="about-grid">
+        <div class="about-heading reveal">
+          <p class="section-overline">SEDIKIT CERITA</p>
+          <h2>Mengubah ide<br>menjadi <em>sesuatu.</em></h2>
+        </div>
+        <div class="about-text reveal delay-1">
+          <p class="large-copy">Saya adalah pribadi yang memiliki rasa ingin tahu tinggi terhadap teknologi dan dunia
+            digital.</p>
+          <p>Saya menikmati proses mempelajari hal baru, memecahkan masalah, dan membuat sesuatu dari awal. Bagi saya,
+            setiap proyek adalah kesempatan untuk mengasah kemampuan sekaligus menghasilkan karya yang bermanfaat.</p><a
+            class="text-link" href="#contact">Mari terhubung <span>↗</span></a>
+        </div>
+      </div>
+      <div class="stats-row">
+        <div class="stat reveal"><strong data-count="100">0</strong><span>% RASA INGIN TAHU</span></div>
+        <div class="stat reveal delay-1"><strong data-count="24">0</strong><span>JAM TERUS BELAJAR</span></div>
+        <div class="stat reveal delay-2"><strong data-count="∞" data-static="true">∞</strong><span>IDE UNTUK
+            DICOBA</span></div>
+      </div>
+    </section>
+
+    <section class="skills section-shell section-pad" id="skills">
+      <div class="section-kicker reveal"><span>02 / KEAHLIAN</span><i></i></div>
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-overline">TOOLS & TECHNOLOGY</p>
+          <h2>Hal yang saya<br><em>pelajari.</em></h2>
+        </div>
+        <p class="heading-note">Kemampuan terus berkembang seiring pengalaman dan eksplorasi proyek baru.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-number">01</div>
+          <div class="skill-icon">⌘</div>
+          <h3>Frontend Development</h3>
+          <p>Membangun tampilan website yang responsif dan interaktif.</p>
+          <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="skill-card reveal delay-1">
+          <div class="skill-number">02</div>
+          <div class="skill-icon">▧</div>
+          <h3>UI / Web Design</h3>
+          <p>Menyusun layout dan tampilan yang rapi, nyaman, serta konsisten.</p>
+          <div class="skill-tags"><span>Layout</span><span>Typography</span><span>Responsive</span></div>
+        </article>
+        <article class="skill-card reveal delay-2">
+          <div class="skill-number">03</div>
+          <div class="skill-icon">⌁</div>
+          <h3>Problem Solving</h3>
+          <p>Mencari solusi melalui proses analisis, percobaan, dan evaluasi.</p>
+          <div class="skill-tags"><span>Analisis</span><span>Debugging</span><span>Learning</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects section-shell section-pad" id="projects">
+      <div class="section-kicker reveal"><span>03 / PROYEK PILIHAN</span><i></i></div>
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-overline">SELECTED WORK</p>
+          <h2>Karya yang<br><em>sedang dibangun.</em></h2>
+        </div>
+        <p class="heading-note">Beberapa contoh proyek. Ganti judul, deskripsi, dan tautannya dengan hasil karya
+          milikmu.</p>
+      </div>
+      <div class="project-filters reveal"><button class="filter-btn active" data-filter="all">Semua
+          <span>03</span></button><button class="filter-btn" data-filter="web">Website</button><button
+          class="filter-btn" data-filter="app">Aplikasi</button></div>
+      <div class="project-grid">
+        <article class="project-card reveal" data-category="web"><a class="project-image project-one" href="#contact">
+            <div class="mock-browser">
+              <div class="browser-bar"><i></i><i></i><i></i><span>myportfolio.site</span></div>
+              <div class="mock-content"><small>HELLO, I'M FARID</small><b>Build your<br>next idea<span>.</span></b>
+                <div class="mock-pill">Explore more ↗</div>
+              </div>
+              <div class="mock-orb"></div>
+            </div><span class="project-open">↗</span>
+          </a>
+          <div class="project-meta">
+            <div><span>WEBSITE / 2026</span>
+              <h3>Personal Portfolio</h3>
+            </div><span class="project-count">01</span>
+          </div>
+          <p>Website personal untuk memperkenalkan profil, keahlian, dan karya.</p>
+        </article>
+        <article class="project-card reveal delay-1" data-category="app"><a class="project-image project-two"
+            href="#contact">
+            <div class="phone-mock">
+              <div class="phone-notch"></div><small>MY FINANCE</small><b>Halo, Farid</b>
+              <div class="balance-box"><span>Total saldo</span><strong>Rp 2.450.000</strong><i>+12,8% bulan ini</i>
+              </div>
+              <div class="phone-items"><i></i><i></i><i></i></div>
+            </div><span class="project-open">↗</span>
+          </a>
+          <div class="project-meta">
+            <div><span>APP / 2026</span>
+              <h3>Aplikasi Keuangan</h3>
+            </div><span class="project-count">02</span>
+          </div>
+          <p>Konsep aplikasi pencatatan keuangan dengan tampilan sederhana.</p>
+        </article>
+        <article class="project-card reveal delay-2" data-category="web"><a class="project-image project-three"
+            href="#contact">
+            <div class="store-mock">
+              <div class="store-top">GOOD<span>FOOD.</span></div>
+              <div class="store-copy"><small>FRESH EVERY DAY</small><b>Good food.<br>Good mood.</b>
+                <div class="store-button">ORDER NOW ↗</div>
+              </div>
+              <div class="food-shape">✳</div>
+            </div><span class="project-open">↗</span>
+          </a>
+          <div class="project-meta">
+            <div><span>WEBSITE / 2026</span>
+              <h3>Landing Page UMKM</h3>
+            </div><span class="project-count">03</span>
+          </div>
+          <p>Landing page promosi produk untuk membantu usaha tampil lebih menarik.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section-shell section-pad" id="contact">
+      <div class="section-kicker reveal"><span>04 / KONTAK</span><i></i></div>
+      <div class="contact-panel reveal">
+        <div class="contact-orb"></div>
+        <p class="section-overline">PUNYA IDE MENARIK?</p>
+        <h2>Mari buat sesuatu<br>yang <em>hebat.</em></h2>
+        <p class="contact-desc">Terbuka untuk berdiskusi, belajar bersama, maupun kesempatan kolaborasi.</p>
+        <a class="btn btn-primary contact-button magnetic" href="mailto:muhamadfaridalfachrezall@gmail.com">Kirim email <span></span></a>
+        <div class="contact-foot"><span>MUHAMMAD FARID AL FACHREZA © 2026</span><span>MADE WITH CURIOSITY <b>✳</b></span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer section-shell"><a class="brand" href="#home">FARID<span>.</span></a><span>Terima kasih sudah
+      berkunjung.</span><a href="#home" class="back-top">KEMBALI KE ATAS </a></footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
